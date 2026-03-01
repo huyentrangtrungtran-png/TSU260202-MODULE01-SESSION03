@@ -1,0 +1,16 @@
+{
+    "folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../../IT-tsubasa/hocOnline/sesion03-html"
+		},
+		{
+			"path": "../sessione02-HTML Basic"
+		}
+	],
+    "settings": {
+        "liveServer.settings.multiRootWorkspaceName": "sesione03-HTML Basic"
+    }
+}
